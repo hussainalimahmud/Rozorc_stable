@@ -7,7 +7,7 @@
 Firmware kustom berbasis **ESP8266** untuk mobil *Remote Control* (RC) yang dikendalikan melalui jaringan Wi-Fi lokal menggunakan antarmuka Web UI interaktif berbasis layar sentuh.
 
 <p align="left">
-  <a href="https://github.com/hussainalimahmud/Rozorc-stable/archive/refs/heads/main.zip">
+  <a href="https://github.com/hussainalimahmud/Rozorc_stable/archive/refs/heads/main.zip">
     <img src="https://img.shields.io/badge/Download-Source%20Code%20(ZIP)-2ea44f?style=for-the-badge&logo=github" alt="Download ZIP">
   </a>
 </p>
